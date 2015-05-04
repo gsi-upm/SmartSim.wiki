@@ -69,7 +69,12 @@ We unpack the compressed file in /lib folder. We have to open the terminal in th
 
 to install the boost numeric bindings.
 
+We also need to install ActiveMQ. We unpack the compressed file in the SmartBody folder, we open the terminal in the generated folder and we execute
 
+* ./configure --disable-ssl
+* make
+* sudo make install
+* sudo ldconfig
 
 When we have the packages installed, we need to perform the following actions to build SmartBody SDK
 
