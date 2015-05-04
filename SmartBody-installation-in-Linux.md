@@ -1,1 +1,38 @@
-aaa
+To develop SmartSim, we have used the SDK that can be downloaded in the SmartBody page
+
+[SDK Linux Download Link](http://sourceforge.net/projects/smartbody/files/SmartBody-r5924-linux.tar.gz/download)
+
+With this link we will download a package that can be decompressed to a folder.
+
+To build the SDK we will need the following packages
+
+* cmake
+* g++
+* libxerces-c3-dev
+* libgl1-mesa-dev
+* libglu1-mesa-dev
+* xutils-dev
+* libxi-dev
+* freeglut3-dev
+* lib-glew-dev
+* libxft-dev
+* libapr1-dev
+* libaprutil1
+* libcppunit-dev
+* liblapack-dev
+* libblas-dev
+* libf2c2-dev
+* build-essential
+* mono-devel
+* mono-xbuild
+* python-dev
+* libopenal-dev
+* libsndfile-dev
+* libalut-dev
+* libflkt1.3-dev
+* libboost-all-dev
+* libode-dev
+* ncurses-dev
+* libprotobuf-dev
+
+
