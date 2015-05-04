@@ -66,6 +66,7 @@ We unpack the compressed file in /lib folder. We have to open the terminal in th
 * sudo mkdir /usr/local/include/boost
 * sudo mkdir /usr/local/include/boost/numeric
 * sudo cp -R boost/numeric/bindings /usr/include/boost/numeric
+
 to install the boost numeric bindings.
 
 
