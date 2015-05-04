@@ -35,4 +35,25 @@ To build the SDK we will need the following packages
 * ncurses-dev
 * libprotobuf-dev
 
+To run the text-to-speech relay we need
 
+* festival-dev
+* ncurses-dev
+
+To build the Ogre3D Viewer
+
+* libzzip-dev
+* libxaw7-dev
+* libxxf86vm-dev
+* libxrandr-dev
+* libfreeimage-dev
+* nvidia-cg-toolkit
+* libois-dev
+* libogre-dev
+* ogre-1.8-samples-data
+
+And for test suite
+
+* imagemagick
+
+We can install all this packages with apt-get from Linux repositories.
