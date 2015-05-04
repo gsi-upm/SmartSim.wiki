@@ -78,3 +78,40 @@ We also need to install ActiveMQ. We unpack the compressed file in the SmartBody
 
 When we have the packages installed, we need to perform the following actions to build SmartBody SDK
 
+In first place, we have to build speech tools and Festival. We open the terminal and execute the following instructions.
+
+To build speech tools
+
+* cd lib/festival/speech_tools
+* chmod +x configure
+* ./configure
+* make clean
+* make
+* make install
+
+To build festival
+
+* cd /lib/festival
+* chmod +x configure
+* ./configure
+* make clean
+* make
+* make install
+
+If our version of libprotobuf is newer than 2.4.1, we have to regenerate the protoc files with the new version headers. To perform this action, we have to execute in a terminal.
+
+* SMARTBODYPROTOCOLSPATH=/path/to/smartbody/src/protocols
+* protoc -I=$SMARTBODYPROTOCOLSPATH --cpp_out=$SMARTBODYPROTOCOLSPATH sbmesh.proto
+* protoc -I=$SMARTBODYPROTOCOLSPATH --cpp_out=$SMARTBODYPROTOCOLSPATH sbmotion.proto
+* protoc -I=$SMARTBODYPROTOCOLSPATH --cpp_out=$SMARTBODYPROTOCOLSPATH sbutilities.proto
+
+And, finally, we can build SmartBody using cmake
+
+We create a build folder with mkdir and we build Smartbody in that folder. Opening the terminal in the SmartBody folder.
+
+* mkdir buildfolder
+* cd buildfolder
+* cmake ..
+* sudo make install
+
+And SmartBody SDK will be built and installed
