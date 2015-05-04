@@ -57,3 +57,18 @@ And for test suite
 * imagemagick
 
 We can install all this packages with apt-get from Linux repositories.
+
+We will also need to download and install install the Boost numeric bindings
+
+[Boost numeric bindings download link](http://mathema.ticia n.de/dl/software/boost-numeric-bindi ngs/boost-numeric-bindings-2008111 6.tar.gz)
+
+We unpack the compressed file in /lib folder. We have to open the terminal in the generated folder and execute
+* sudo mkdir /usr/local/include/boost
+* sudo mkdir /usr/local/include/boost/numeric
+* sudo cp -R boost/numeric/bindings /usr/include/boost/numeric
+to install the boost numeric bindings.
+
+
+
+When we have the packages installed, we need to perform the following actions to build SmartBody SDK
+
