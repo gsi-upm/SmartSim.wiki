@@ -61,7 +61,7 @@ We will also need to download and install install the Boost numeric bindings. To
 
 [Boost numeric bindings download link](http://mathema.tician.de/dl/software/boost-numeric-bindings/)
 
-We unpack the compressed file in /lib folder. We have to open the terminal in the generated folder and execute
+We unpack the compressed file in /lib folder (we must create the directory). We have to open the terminal in the generated folder and execute
 * sudo mkdir /usr/local/include/boost
 * sudo mkdir /usr/local/include/boost/numeric
 * sudo cp -R boost/numeric/bindings /usr/include/boost/numeric
