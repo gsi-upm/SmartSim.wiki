@@ -59,7 +59,7 @@ We can install all this packages with apt-get from Linux repositories.
 
 We will also need to download and install install the Boost numeric bindings
 
-[Boost numeric bindings download link](http://mathema.ticia n.de/dl/software/boost-numeric-bindi ngs/boost-numeric-bindings-2008111 6.tar.gz)
+[Boost numeric bindings download link](http://mathema.tician.de/dl/software/boost-numeric-bindings/)
 
 We unpack the compressed file in /lib folder. We have to open the terminal in the generated folder and execute
 * sudo mkdir /usr/local/include/boost
