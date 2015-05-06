@@ -57,7 +57,7 @@ And for test suite
 
 We can install all this packages with apt-get from Linux repositories.
 
-We will also need to download and install install the Boost numeric bindings
+We will also need to download and install install the Boost numeric bindings. To download it, we have to save the link of the version we need.
 
 [Boost numeric bindings download link](http://mathema.tician.de/dl/software/boost-numeric-bindings/)
 
