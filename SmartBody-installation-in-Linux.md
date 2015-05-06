@@ -49,8 +49,7 @@ To build the Ogre3D Viewer
 * libfreeimage-dev
 * nvidia-cg-toolkit
 * libois-dev
-* libogre-dev
-* ogre-1.8-samples-data
+* libogre-1.8-dev
 
 And for test suite
 
