@@ -14,10 +14,10 @@ To build the SDK we will need the following packages
 * xutils-dev
 * libxi-dev
 * freeglut3-dev
-* lib-glew-dev
+* libglew-dev
 * libxft-dev
 * libapr1-dev
-* libaprutil1
+* libaprutil1-dev
 * libcppunit-dev
 * liblapack-dev
 * libblas-dev
@@ -29,7 +29,7 @@ To build the SDK we will need the following packages
 * libopenal-dev
 * libsndfile-dev
 * libalut-dev
-* libflkt1.3-dev
+* libfltk1.3-dev
 * libboost-all-dev
 * libode-dev
 * ncurses-dev
