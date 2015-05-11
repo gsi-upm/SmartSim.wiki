@@ -34,6 +34,7 @@ To build the SDK we will need the following packages
 * libode-dev
 * ncurses-dev
 * libprotobuf-dev
+* libprotoc-dev
 * protobuf-compiler
 
 To run the text-to-speech relay we need
